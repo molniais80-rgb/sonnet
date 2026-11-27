@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Sonnet Messenger",
+  "short_name": "Sonnet",
+  "description": "Sonnet — messenger",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#17212b",
+  "theme_color": "#17212b",
+  "icons": [
+    {
+      "src": "/sonnet-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "sonnet-messenger",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "npm@10.9.2",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w @sonnet/api\" \"npm run dev -w @sonnet/web\"",
+    "build": "npm run build -w @sonnet/api && npm run build -w @sonnet/web",
+    "typecheck": "npm run typecheck -w @sonnet/api && npm run typecheck -w @sonnet/web",
+    "test": "npm run test -w @sonnet/api",
+    "db:generate": "npm run db:generate -w @sonnet/api",
+    "db:migrate": "npm run db:migrate -w @sonnet/api",
+    "db:seed": "npm run db:seed -w @sonnet/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
+}

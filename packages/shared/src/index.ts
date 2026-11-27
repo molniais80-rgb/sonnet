@@ -1,0 +1,1 @@
+export type ApiHealth = { service: "sonnet-api"; status: "ok"; timestamp: string };
